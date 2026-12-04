@@ -6022,18 +6022,16 @@ body {
 })();
 
 </script>
-
 <script>
   document.querySelectorAll('td.bases-td[data-column="source"] > span').forEach(span => {
-  const url = span.textContent.trim();
-  if (!/^https?:\/\//.test(url)) return;
-  const a = document.createElement("a");
-  a.href = url;
-  a.target = "_blank";
-  a.rel = "noopener";
-  a.textContent = url;
-  span.replaceChildren(a);
+    const url = span.textContent.trim();
+    if (!/^https?:\/\//.test(url)) return;
+    const a = document.createElement("a");
+    a.href = url;
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.textContent = url;
+    span.replaceChildren(a);
 });
-</script>
-</body>
+</script></body>
 </html>
